@@ -1,0 +1,4 @@
+body{background:linear-gradient(135deg,#0a0f2c,#1b1050 60%,#0a2a4a);color:#e8ecff;min-height:100vh}
+.glass{background:rgba(255,255,255,.07);backdrop-filter:blur(10px);border:1px solid rgba(0,229,255,.25);border-radius:14px;transition:.2s}.glass:hover{transform:translateY(-2px)}
+.grad{background:linear-gradient(90deg,#7c4dff,#00e5ff);-webkit-background-clip:text;color:transparent}.thumb{width:70px;height:70px;object-fit:cover;border-radius:8px}
+.form-control,.form-select{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.2)}.form-control::placeholder{color:#aab}.text-muted{color:#aab!important}a{color:#00e5ff}

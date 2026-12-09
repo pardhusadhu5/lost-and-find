@@ -1,0 +1,1 @@
+{% extends "base.html" %}{% block body %}<h2>Notifications</h2>{% for n in rows %}<div class="glass p-2 mb-2">{{'🆕' if not n.is_read else '✔'}} {{n.message}} <small class="text-muted">{{n.created}}</small> {% if n.link %}<a href="{{n.link}}">Open</a>{% endif %}</div>{% else %}<p>No notifications.</p>{% endfor %}{% endblock %}

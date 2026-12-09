@@ -1,0 +1,4 @@
+{% extends "base.html" %}{% block body %}<div class="glass p-4 mx-auto" style="max-width:420px"><h3>{{ 'Register' if mode=='register' else 'Login' }}</h3><form method="post">
+{% if mode=='register' %}<input class="form-control mb-2" name="name" placeholder="Name" required>{% endif %}<input class="form-control mb-2" type="email" name="email" placeholder="Email" required>
+<input class="form-control mb-3" type="password" name="password" placeholder="Password" required><button class="btn btn-info w-100">Go</button></form>
+{% if mode=='login' %}<small class="text-muted d-block mt-3">Demo: riya@demo.com / demo123 (owner), arjun@demo.com / demo123 (finder), admin@demo.com / admin123</small>{% endif %}</div>{% endblock %}

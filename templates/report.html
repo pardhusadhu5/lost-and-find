@@ -1,0 +1,11 @@
+{% extends "base.html" %}{% block body %}<div class="glass p-4"><h3>Report {{kind|title}} Item</h3><form method="post" enctype="multipart/form-data" class="row g-2">
+<div class="col-md-6"><input class="form-control" name="name" placeholder="Item name *" required></div>
+<div class="col-md-6"><select class="form-select" name="category"><option value="">Category (AI will guess)</option>{% for c in ['Wallet','Mobile Phone','Backpack','Watch','Bottle','Laptop','Keys','Other'] %}<option>{{c}}</option>{% endfor %}</select></div>
+<div class="col-md-6"><input class="form-control" name="colour" placeholder="Colour"></div><div class="col-md-6"><input class="form-control" name="brand" placeholder="Brand"></div>
+<div class="col-12"><textarea class="form-control" name="description" placeholder="Detailed description *" required></textarea></div>
+<div class="col-12"><input class="form-control" name="features" placeholder="Unique identifying features"></div>
+<div class="col-12"><input class="form-control" name="private_detail" placeholder="{{ 'PRIVATE: hidden detail only the owner would know (never shown to others)' if kind=='found' else 'Private notes (never shown to others)' }}"></div>
+<div class="col-md-4"><input class="form-control" type="date" name="date" required></div><div class="col-md-4"><input class="form-control" type="time" name="time"></div><div class="col-md-4"><input class="form-control" name="location" placeholder="Location *" required></div>
+<div class="col-md-6"><input class="form-control" name="contact" placeholder="Contact details"></div>
+<div class="col-md-6"><input class="form-control" type="file" name="image" accept="image/*" onchange="p.src=URL.createObjectURL(this.files[0]);p.style.display='block'"></div>
+<div class="col-12"><img id="p" class="thumb" style="display:none;width:120px;height:120px"></div><div class="col-12"><button class="btn btn-info">Submit & Investigate</button></div></form></div>{% endblock %}

@@ -1,0 +1,2 @@
+{% extends "base.html" %}{% block body %}<h2>Welcome, {{session.name}}</h2><div class="row g-3 my-2"><div class="col-md-4"><div class="glass p-3"><h3>{{lost|length}}</h3>Lost reports</div></div><div class="col-md-4"><div class="glass p-3"><h3>{{found|length}}</h3>Found reports</div></div><div class="col-md-4"><div class="glass p-3"><h3>{{cases|length}}</h3>Active cases</div></div></div>
+<h4 class="mt-4">Top Cases</h4>{% include "_cards.html" %}{% endblock %}

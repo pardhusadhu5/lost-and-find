@@ -1,0 +1,1 @@
+{% extends "base.html" %}{% block body %}<h2>{{title}}</h2>{% for g,cases in groups.items() %}<h5 class="mt-4">{{g}} ({{cases|length}})</h5>{% include "_cards.html" %}{% endfor %}{% endblock %}
